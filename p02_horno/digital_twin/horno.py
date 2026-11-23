@@ -12,4 +12,4 @@ class GemeloHorno:
     if temperatura_final < -273.15:
       return -273.15
     else:
-      return self._temperatura
+      return temperatura_final
