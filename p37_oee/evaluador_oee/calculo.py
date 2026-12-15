@@ -2,7 +2,7 @@ from oee_data.metricas import FactorOEE
 
 
 class EvaluadorOEE:
-    def calcular_oee_porcentaje(self, factor_obj: FactorOEE) -> float:
+    def calcular_oee_porcentaje(self, factor_obj: FactorOEE):
         return (
             factor_obj.disponibilidad
             * factor_obj.rendimiento

@@ -1,21 +1,21 @@
 class OperacionCNC:
-    def __init__(self, nom_fase: str, tiempo_seg: int) -> None:
+    def __init__(self, nom_fase: str, tiempo_seg: int):
         self.nombre = nom_fase
         self.duracion_seg = tiempo_seg
 
 
 class LoteMecanizado:
-    def __init__(self) -> None:
+    def __init__(self):
         self.__operaciones: list[OperacionCNC] = []
 
     @property
-    def total_fases(self) -> int:
+    def total_fases(self):
         return len(self.__operaciones)
 
-    def agregar_operacion(self, operacion_obj: OperacionCNC) -> None:
+    def agregar_operacion(self, operacion_obj: OperacionCNC):
         self.__operaciones.append(operacion_obj)
 
-    def obtener_tiempo_ciclo(self) -> str:
+    def obtener_tiempo_ciclo(self):
         total_seg = sum(op.duracion_seg for op in self.__operaciones)
         minutos, segundos = divmod(total_seg, 60)
         return f"{minutos} min {segundos} seg"

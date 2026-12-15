@@ -5,7 +5,7 @@ class MedidorElectrico:
     self._precio_kwh = tarifa_kwh
 
   @property
-  def kwh_consumidos(self) -> float:
+  def kwh_consumidos(self):
     return self._kwh_consumidos
 
   @kwh_consumidos.setter
@@ -15,6 +15,6 @@ class MedidorElectrico:
     else:
       raise ValueError
 
-  def calcular_coste_total(self) -> float:
+  def calcular_coste_total(self):
     coste = self._kwh_consumidos * self._precio_kwh
     return coste

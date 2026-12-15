@@ -4,5 +4,5 @@ class RobotAMR:
     self.__bateria_pct = bateria_pct_val
 
   @property
-  def bateria_pct(self) -> float:
+  def bateria_pct(self):
     return self.__bateria_pct

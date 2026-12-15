@@ -2,9 +2,9 @@ from optica.camara import CamaraIndustrial
 
 
 class EstacionCalidad:
-    def __init__(self, nom_estacion: str, mp_sensor: float) -> None:
+    def __init__(self, nom_estacion: str, mp_sensor: float):
         self.id_estacion = nom_estacion
         self.camara = CamaraIndustrial(mp_sensor)
 
-    def evaluar_piezas_minuto(self, num_piezas: int) -> float:
+    def evaluar_piezas_minuto(self, num_piezas: int):
         return float(num_piezas)

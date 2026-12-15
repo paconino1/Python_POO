@@ -4,5 +4,5 @@ class TrabajoImpresion3D:
         self.capas_totales = num_capas
         self.gramos_por_capa = 0.15
 
-    def calcular_material_g(self) -> float:
+    def calcular_material_g(self):
         return self.capas_totales * self.gramos_por_capa

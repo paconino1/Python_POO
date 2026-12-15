@@ -2,7 +2,7 @@ import re
 
 
 class ParserMQTT:
-    def parsear_trama(self, cadena_trama: str) -> tuple[str, float]:
+    def parsear_trama(self, cadena_trama: str):
         coincidencia = re.match(
             r"^\s*([^=]+?)\s*=\s*([-+]?\d+(?:\.\d+)?)\s*$", cadena_trama
         )

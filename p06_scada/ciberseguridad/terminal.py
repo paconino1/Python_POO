@@ -1,14 +1,14 @@
 class TerminalSCADA:
-    def __init__(self, id_terminal_in: str, token_secreto: str) -> None:
+    def __init__(self, id_terminal_in: str, token_secreto: str):
         self.id_terminal = id_terminal_in
         self.__token_seguridad = token_secreto
         self.__intentos_fallidos = 0
 
     @property
-    def intentos_fallidos(self) -> int:
+    def intentos_fallidos(self):
         return self.__intentos_fallidos
 
-    def validar_acceso(self, token_probado: str) -> bool:
+    def validar_acceso(self, token_probado: str):
         if self.__intentos_fallidos >= 3:
             return False
         if token_probado == self.__token_seguridad:
